@@ -3,7 +3,7 @@
    All decisions now go to Flask API → SQLite database
    ════════════════════════════════════════════════════════ */
 
-const API = "/api";  // same server serves both frontend and API
+const API = "https://loan-eligibility-checker-e9rn.onrender.com/api";  // same server serves both frontend and API
 
 const MONTHLY_RATE = 0.015;
 const DTI_SAFE     = 0.30;
